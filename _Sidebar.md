@@ -8,3 +8,4 @@
 | 📈 [Diagrama de Componentes](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Diagrama-de-Componentes)|
 | 📈 [Diagrama de Implantação](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)|
 
+[te](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC001-Notificar-encaminhamento-para-t%C3%A9rreo)
