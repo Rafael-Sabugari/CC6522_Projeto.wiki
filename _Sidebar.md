@@ -18,7 +18,7 @@
 
 [Especificação | CC005 Gerenciar elevadores](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC005-Gerenciar-elevadores)
 
-[Especificação | CC006 Gerenciar usuários](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC006-Gerenciar-usu%C3%A1rios) FALTANDO
+[Especificação | CC006 Gerenciar usuários](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC006-Gerenciar-usu%C3%A1rios)
 
 [Especificação | CC007 Solicitar elevador](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC007-Solicitar-elevador) FALTANDO
 
