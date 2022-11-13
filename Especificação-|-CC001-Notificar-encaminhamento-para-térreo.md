@@ -1,6 +1,6 @@
 || Caso de Uso |
 | --- | --- |
-| Identificador | CC001  |
+| Identificador | CC001 |
 | Atores | Principal: Sensores |
 | Sumário | O sensor identificar incêndio para notificar o controlador pro encaminhamento para térreo |
 | Complexidade | Baixa |
