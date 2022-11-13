@@ -24,4 +24,4 @@
 
 [Especificação | CC008 Escolher andar](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC008-Escolher-andar) **FALTANDO**
 
-[Especificação | CC009 Escolher o andar VIP](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC009-Escolher-o-andar-VIP) FALTANDO
+[Especificação | CC009 Escolher o andar VIP](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC009-Escolher-o-andar-VIP) **FALTANDO**
