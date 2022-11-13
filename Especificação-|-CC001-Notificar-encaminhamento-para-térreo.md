@@ -8,3 +8,9 @@
 | Pós-Condições | O sistema deve notificar o controlador |
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
+
+|Fluxo principal|
+| --- |
+|1 - O sensor identifica incêndio|
+|2 - O sensor notifica controlador|
+|3 - Controlador encaminha elevador para térreo|
