@@ -12,7 +12,7 @@
 
 [Especificação | CC002 Notificar peso excedente](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC002-Notificar-peso-excedente)
 
-[Especificação | CC003 Reconhecimento facial](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC003-Reconhecimento-facial) FALTANDO
+[Especificação | CC003 Reconhecimento facial](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC003-Reconhecimento-facial)
 
 [Especificação | CC004 Notificar fechamento possível da porta](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC004-Notificar-fechamento-poss%C3%ADvel-da-porta) FALTANDO
 
