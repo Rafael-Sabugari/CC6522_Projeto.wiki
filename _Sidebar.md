@@ -10,7 +10,7 @@
 
 [Especificação | CC001 Notificar encaminhamento para térreo](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC001-Notificar-encaminhamento-para-t%C3%A9rreo) 
 
-[Especificação | CC002 Notificar peso excedente](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC002-Notificar-peso-excedente) FALTANDO
+[Especificação | CC002 Notificar peso excedente](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC002-Notificar-peso-excedente)
 
 [Especificação | CC003 Reconhecimento facial](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC003-Reconhecimento-facial) FALTANDO
 
