@@ -14,3 +14,11 @@
 |1 - O sensor identifica incêndio|
 |2 - O sensor notifica controlador|
 |3 - Controlador encaminha elevador para térreo|
+
+|Fluxo alternativo|
+| --- |
+|1 - O sensor não identifica nenhum incêndio|
+
+|Fluxo de exceção|
+| --- |
+|1 - Elevador já estiver no térreo|
