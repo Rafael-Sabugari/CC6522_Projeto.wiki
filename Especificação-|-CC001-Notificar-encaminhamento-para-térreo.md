@@ -1,7 +1,7 @@
 || Caso de Uso |
 | --- | --- |
 | Identificador | CC001  |
-| Atores | Principal: Prestador |
+| Atores | Principal: Sensores |
 | Sumário | O cliente usa o sistema pra ver a disponibilidade da data do serviço |
 | Complexidade | Baixa |
 | Pré-Condições | O cliente deve estar logado |
