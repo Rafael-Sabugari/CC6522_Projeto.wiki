@@ -2,9 +2,9 @@
 | --- | --- |
 | Identificador | CC001  |
 | Atores | Principal: Sensores |
-| Sumário | O cliente usa o sistema pra ver a disponibilidade da data do serviço |
+| Sumário | O sensor identificar incêndio para notificar o controlador pro encaminhamento para térreo |
 | Complexidade | Baixa |
-| Pré-Condições | O cliente deve estar logado |
-| Pós-Condições | O sistema deve armazenar as informações do agendamento |
-| Ponto de Inclusão | Ter recebido uma solicitação de serviço |
+| Pré-Condições | O sensor deve identificar incêndio |
+| Pós-Condições | O sistema deve notificar o controlador |
+| Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
