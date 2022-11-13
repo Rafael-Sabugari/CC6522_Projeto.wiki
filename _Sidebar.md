@@ -16,7 +16,7 @@
 
 [Especificação | CC004 Notificar fechamento possível da porta](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC004-Notificar-fechamento-poss%C3%ADvel-da-porta) FALTANDO
 
-[Especificação | CC005 Gerenciar elevadores](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC005-Gerenciar-elevadores) FALTANDO
+[Especificação | CC005 Gerenciar elevadores](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC005-Gerenciar-elevadores)
 
 [Especificação | CC006 Gerenciar usuários](https://github.com/Rafael-Sabugari/CC6522_Projeto/wiki/Especifica%C3%A7%C3%A3o-%7C-CC006-Gerenciar-usu%C3%A1rios) FALTANDO
 
