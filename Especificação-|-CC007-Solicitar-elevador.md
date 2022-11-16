@@ -14,7 +14,6 @@
 |1 - O passageiro seleciona o andar (Sendo liberado os andares VIPs através do sensor)|
 |2 - O controlador encaminha o elevador até o andar do passageiro|
 |3 - O controlador abre as portas para o passageiro|
-|4 - Encaminha o passageiro até o andar desejado|
 
 |Fluxo alternativo|
 | --- |
